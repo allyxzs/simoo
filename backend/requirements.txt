@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+redis>=5.0
+langgraph>=0.2
+# opcional: refinamento do AI Analyst por LLM
+anthropic>=0.40

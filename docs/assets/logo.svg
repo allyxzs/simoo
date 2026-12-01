@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 210" width="200" height="210" role="img" aria-label="SIMOO — vaquinha">
+  <defs><clipPath id="head"><path id="hp" d="M58 76 C70 64 130 64 142 76 C154 100 150 140 138 170 C130 195 70 195 62 170 C50 140 46 100 58 76 Z"/></clipPath></defs>
+  <!-- rede de cenário entre os chifres -->
+  <path d="M46 40 Q100 4 154 40" fill="none" stroke="#7DDB8A" stroke-width="2.5" stroke-dasharray="4 5" stroke-linecap="round"/>
+  <circle cx="46" cy="40" r="7" fill="#7DDB8A" stroke="#1B2638" stroke-width="3"/>
+  <circle cx="154" cy="40" r="7" fill="#7DDB8A" stroke="#1B2638" stroke-width="3"/>
+  <circle cx="100" cy="21" r="6" fill="#FF8FA3" stroke="#1B2638" stroke-width="3"/>
+  <!-- chifres -->
+  <path d="M72 74 C54 66 44 54 46 40" fill="none" stroke="#1B2638" stroke-width="15" stroke-linecap="round"/>
+  <path d="M128 74 C146 66 156 54 154 40" fill="none" stroke="#1B2638" stroke-width="15" stroke-linecap="round"/>
+  <path d="M72 74 C54 66 44 54 46 40" fill="none" stroke="#FFC857" stroke-width="8" stroke-linecap="round"/>
+  <path d="M128 74 C146 66 156 54 154 40" fill="none" stroke="#FFC857" stroke-width="8" stroke-linecap="round"/>
+  <!-- orelhas -->
+  <g transform="rotate(-22 42 108)"><ellipse cx="42" cy="108" rx="24" ry="13" fill="#fff" stroke="#1B2638" stroke-width="4"/><ellipse cx="44" cy="108" rx="13" ry="6.5" fill="#FFB3C1"/></g>
+  <g transform="rotate(22 158 108)"><ellipse cx="158" cy="108" rx="24" ry="13" fill="#fff" stroke="#1B2638" stroke-width="4"/><ellipse cx="156" cy="108" rx="13" ry="6.5" fill="#FFB3C1"/></g>
+  <!-- cabeça -->
+  <use href="#hp" fill="#fff" stroke="#1B2638" stroke-width="4" stroke-linejoin="round"/>
+  <g clip-path="url(#head)" fill="#1B2638">
+    <path d="M60 78 C80 66 100 72 96 88 C93 102 72 104 62 96 C52 88 54 82 60 78 Z"/>
+    <path d="M134 128 C146 124 152 138 146 150 C140 158 128 152 128 140 Z"/>
+  </g>
+  <use href="#hp" fill="none" stroke="#1B2638" stroke-width="4" stroke-linejoin="round"/>
+  <!-- focinho -->
+  <ellipse cx="100" cy="170" rx="37" ry="25" fill="#FFB3C1" stroke="#1B2638" stroke-width="4"/>
+  <ellipse cx="87" cy="170" rx="5" ry="8" fill="#1B2638"/><ellipse cx="113" cy="170" rx="5" ry="8" fill="#1B2638"/>
+  <!-- olhos -->
+  <circle cx="80" cy="122" r="7" fill="#1B2638"/><circle cx="120" cy="122" r="7" fill="#1B2638"/>
+  <circle cx="82" cy="119.5" r="2.4" fill="#fff"/><circle cx="122" cy="119.5" r="2.4" fill="#fff"/>
+</svg>

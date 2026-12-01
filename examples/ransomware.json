@@ -1,0 +1,18 @@
+{
+  "scenario": {
+    "name": "Incidente de ransomware",
+    "horizon": 24,
+    "variables": {"budget": 100, "stability": 80, "reputation": 70, "revenue": 60},
+    "agents": [
+      {"id": "soc", "name": "Time de SOC", "goal": "stability", "strategy": "defensive", "count": 4},
+      {"id": "attacker", "name": "Atacante externo", "goal": "revenue", "strategy": "aggressive", "risk_appetite": 0.9}
+    ],
+    "events": [
+      {"id": "phishing", "name": "Campanha de phishing", "probability": 0.1, "impact": {"stability": -6}, "triggers": {"ransomware": 0.12}},
+      {"id": "ransomware", "name": "Ransomware em produção", "probability": 0.02, "impact": {"stability": -28, "revenue": -18}}
+    ],
+    "failure_conditions": [{"variable": "stability", "op": "<", "value": 15}]
+  },
+  "runs": 1024,
+  "seed": 42
+}

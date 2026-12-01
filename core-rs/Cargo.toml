@@ -1,0 +1,10 @@
+[package]
+name = "simoo-core"
+version = "0.1.0"
+edition = "2021"
+description = "Kernel Monte Carlo de alto desempenho do SIMOO"
+license = "MIT"
+
+[profile.release]
+opt-level = 3
+lto = true
